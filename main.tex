@@ -1,0 +1,31 @@
+\documentclass{appendix}
+\addbibresource{ref.bib}
+\begin{document}
+\begin{center}
+	\Large
+	\textit{Online Supplement to} \par
+	\textbf{PAPER TITLE}
+\end{center}
+
+
+\section{Notation}
+textual citation, \citet{lowry1951protein}; parentheses citation \citep{lowry1951protein}.
+
+
+\Cref{tab: notation} provides a notation table.
+\begin{table}[H]
+	\centering
+	\caption{Notation Table}
+	\label{tab: notation}
+	\input{table/notation.tex}
+\end{table}
+\section{Robustness Check}
+\Cref{fig: demo} provides a demo on importing a figure.
+\begin{figure}[htb]
+	\centering
+	\includegraphics[width=0.4\linewidth]{figure/demo.jpg}
+	\caption{A demo of a figure}
+	\label{fig: demo}
+\end{figure}
+\printbibliography
+\end{document}
