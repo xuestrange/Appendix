@@ -12,6 +12,8 @@ The template uses a custom `appendix` document class with APA-style references, 
 - `table/notation.tex` - example table included from `main.tex`.
 - `figure/demo.jpg` - example figure included from `main.tex`.
 
+## Preview
+![Preview](https://raw.githubusercontent.com/xuestrange/picGoUploader/main/img/20260615122409064.png)
 ## Usage
 
 1. Edit the paper title and appendix content in `main.tex`.
